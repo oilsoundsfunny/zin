@@ -21,19 +21,20 @@
 	- see pruning
 
 ## dependency
-- zig 0.15.2
+- zig 0.17.0
 
 ## building
 ```
-$ git clone --depth 1 https://codeberg.org/oilsoundsfunny/zin.git
-$ cd zin
-$ zig build --prefix PREFIX --release=fast
+$ git clone --depth 1 https://codeberg.org/oilsoundsfunny/zin && cd zin
+$ zig build -Devalfile=EVALFILE --prefix PREFIX --release=fast
 ```
+
+EVALFILE should be [main.bin](https://codeberg.org/oilsoundsfunny/zin-nets/src/branch/main/main.bin)
 
 the program is output as $PREFIX/bin/zin
 
 ## thanks
-- @JonathanHallstrom (author of [pawnocchio](https://github.com/JonathanHallstrom/pawnocchio)) for training nets and many yoinks :33
+- @JonathanHallstrom, author of [pawnocchio](https://github.com/JonathanHallstrom/pawnocchio), for training nets
 - @urisinger for cleaning up tunables
-- many others in the Alpha-Beta discord server (public soon:tm:)
+- others in [Alpha-Beta](https://discord.gg/eGaMrVeXSj)
 
