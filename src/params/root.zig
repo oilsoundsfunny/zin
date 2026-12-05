@@ -151,7 +151,6 @@ const tunables = blk: {
         .{ .name = "rfp_depth_mult",    .min = -131072, .max = 131072, .c_end = 12288.0 },
         .{ .name = "rfp_depth_bias",    .min =       0, .max = 196608, .c_end = 12288.0 },
         .{ .name = "rfp_ntm_worsening", .min =       0, .max =     96, .c_end =     2.0 },
-        .{ .name = "rfp_fail_firm",     .min =       0, .max =   1024, .c_end =    48.0 },
 
         .{ .name = "nmp_eval_margin", .min = 0, .max =   64, .c_end =  2.0 },
         .{ .name = "nmp_base_r",      .min = 0, .max = 1536, .c_end = 48.0 },

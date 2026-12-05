@@ -68,7 +68,6 @@
     .rfp_depth_mult = 81663,
     .rfp_depth_bias = 10428,
     .rfp_ntm_worsening = 39,
-    .rfp_fail_firm = 997,
     .nmp_eval_margin = 35,
     .nmp_base_r = 726,
     .nmp_depth_mult = 77,

@@ -952,21 +952,17 @@ fn ab(
         !is_singular and
         !is_checked and
         d <= 7 and
-        corr_eval >= b + 6)
-    {
-        const margin = blk: {
+        corr_eval >= b + 6 and
+        corr_eval >= b + blk: {
             const by_d =
                 params.values.rfp_depth_quad * d * d +
                 params.values.rfp_depth_mult * d +
                 params.values.rfp_depth_bias;
             const ntm = params.values.rfp_ntm_worsening * @intFromBool(ntm_worsening);
             break :blk @divTrunc(by_d, 1024) - ntm;
-        };
-        if (corr_eval >= b + margin) {
-            const lhs = corr_eval * params.values.rfp_fail_firm;
-            const rhs = b * (1024 - params.values.rfp_fail_firm);
-            return evaluation.score.clamp(@divTrunc(lhs + rhs, 1024));
-        }
+        })
+    {
+        return corr_eval;
     }
 
     if (!is_pv and
